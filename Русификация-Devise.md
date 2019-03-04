@@ -11,6 +11,8 @@ config.i18n.default_locale = :ru
 
 ### 3. Добавить перевод для "Запомнить меня"
 ```
+# config/locales/devise.ru.yml
+
 ru:
   activerecord:
     attributes:
